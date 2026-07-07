@@ -17,7 +17,7 @@ Focus areas:
 - Deadlock avoidance
 - Performance optimization
 
-### [Jumbo File System](docs/jumbo-file-system.md)
+### [Jumbo File System](docs/file-system.md)
 
 Implemented a direct indexed file system in C on top of a simulated block device, including persistent directories, inodes, file metadata, append only writes, reads, deletion, error handling, and block reclamation.
 
